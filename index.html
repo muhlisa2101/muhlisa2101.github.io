@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhlisa | Portfolio</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  line-height: 1.7;
+}
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #17243a;
+}
+.logo { color: #55d6be; font-size: 25px; font-weight: bold; }
+nav a { color: white; text-decoration: none; margin-left: 18px; }
+.hero {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+.hero h1 { font-size: 48px; margin: 15px; }
+.hero h1 span { color: #55d6be; }
+.hero p { color: #c5d0df; max-width: 600px; }
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background: #55d6be;
+  color: #101827;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+section { padding: 65px 8%; }
+h2 { color: #55d6be; margin-bottom: 20px; font-size: 30px; }
+.about, .project {
+  background: #1c2b43;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 15px;
+}
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #17243a;
+  color: #c5d0df;
+}
+@media(max-width:600px) {
+  header { flex-direction: column; gap: 10px; }
+  nav a { margin: 5px; }
+  .hero h1 { font-size: 34px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">MUHLISA.</div>
+  <nav>
+    <a href="#home">Bosh sahifa</a>
+    <a href="#about">Men haqimda</a>
+    <a href="#projects">Loyihalar</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+</header>
+<div class="hero" id="home">
+  <h1>Salom! Men <span>Muhlisa</span></h1>
+  <h3>Talaba | Kelajakdagi mutaxassis</h3>
+  <p>Kompyuter lingvistikasi yo‘nalishida tahsil olaman. Zamonaviy texnologiyalar va yangi loyihalar yaratishga qiziqaman.</p>
+  <a class="btn" href="#about">Men haqimda</a>
+</div>
+<section id="about">
+  <h2>Men haqimda</h2>
+  <div class="about">
+    <p>Men Muhlisa Tursunxo‘jayeva. Toshkent shahrida yashayman. Kompyuter lingvistikasi yo‘nalishida tahsil olaman. Yangi bilimlar olish va ijodiy loyihalar yaratishni yaxshi ko‘raman.</p>
+  </div>
+</section>
+<section id="projects">
+  <h2>Mening loyihalarim</h2>
+  <div class="projects">
+    <div class="project"><h3>HTML o‘yinlar</h3><p>Interaktiv va musiqali ta'limiy o‘yinlar.</p></div>
+    <div class="project"><h3>Veb-dizayn</h3><p>Zamonaviy veb-sahifalar yaratish.</p></div>
+    <div class="project"><h3>Ijodiy ishlar</h3><p>Raqamli ijod va yangi g‘oyalar.</p></div>
+  </div>
+</section>
+<section id="contact">
+  <h2>Bog‘lanish</h2>
+  <p>Men bilan bog‘lanish uchun GitHub sahifamga tashrif buyuring.</p>
+  <a class="btn" href="https://github.com/">GitHub</a>
+</section>
+<footer>© 2026 Muhlisa | Shaxsiy portfolio</footer>
+</body>
+</html>
